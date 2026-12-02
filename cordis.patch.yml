@@ -1,0 +1,5 @@
+# Switches on Custom plugin markets once, so the curated index can be added to
+# Plugins → Discover. Turning it off later is respected.
+- insert:
+    - id: tencent-meeting-market
+      name: dsh-tencent-meeting-market

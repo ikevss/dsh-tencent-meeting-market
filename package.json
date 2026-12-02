@@ -1,0 +1,53 @@
+{
+  "name": "dsh-tencent-meeting-market",
+  "version": "1.0.0",
+  "description": "A curated DeepSeek Harness plugin index, maintained by ikevss. Adds a second source to Plugins → Discover.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ikevss",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "index.json",
+    "icons",
+    "icon.svg",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "plugin-market",
+    "plugin-index",
+    "tencent-meeting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ikevss/dsh-tencent-meeting-market.git"
+  },
+  "homepage": "https://github.com/ikevss/dsh-tencent-meeting-market#readme",
+  "bugs": {
+    "url": "https://github.com/ikevss/dsh-tencent-meeting-market/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
