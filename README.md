@@ -46,10 +46,14 @@ dsh plugin --profile desktop add dsh-tencent-meeting-market
 `scripts/build-index.mjs` 从 npm registry 和 GitHub API 实拉版本号、发布时间、star 数、下载量，不手写。
 
 ```bash
+git clone https://github.com/ikevss/dsh-tencent-meeting-market.git
+cd dsh-tencent-meeting-market
 GITHUB_TOKEN=xxx node scripts/build-index.mjs --out .
 ```
 
 生成物是 `index.json` 和 `icons/`（图标按内容 sha256 命名，和 dshopen.org 同一约定）。改完跑一次就行，CI 不自动跑——索引更新的时机由人决定。
+
+这个脚本只在仓库里，不进 npm 包：装插件的人只需要索引，不需要生成器。
 
 ## 格式
 
